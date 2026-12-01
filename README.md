@@ -19,7 +19,7 @@ To test live **Gemini API** generation (`gemini-4-hydrogen` structured blueprint
    export GEMINI_API_KEY="your_key"
    npm start
    ```
-3. Visit `http://localhost:3000` — the frontend automatically routes `/api/gemini` through `server.js` (or `api/gemini.js` on serverless platforms) using the official `@google/genai` SDK.
+3. Visit `http://localhost:3000` — the frontend automatically routes `/api/gemini` through `scripts/local-server.js` (or `api/gemini.js` on Vercel) using the official `@google/genai` SDK.
 
 ## Customization
 
